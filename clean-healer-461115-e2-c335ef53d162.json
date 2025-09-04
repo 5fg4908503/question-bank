@@ -1,0 +1,13 @@
+{
+  "type": "service_account",
+  "project_id": "clean-healer-461115-e2",
+  "private_key_id": "c335ef53d162835d9a95b73c94fe064d745d2911",
+  "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvwIBADANBgkqhkiG9w0BAQEFAASCBKkwggSlAgEAAoIBAQCjv5x7T1IDUn0O\nzTNwHklE2bm8MfIO9ag7hvsXRR+dKhVZ6XKS7E6zpR0LTa/R2Y5H46M9lgN/6THg\nIUi7qjRFwWWDXLFmcamKSLcxOfz7A1/dGM5BYhzkx2XG+/5cVJH+F65Ki5huL5x/\nutG8rxyi1dyEl69fo0qW+hWf+SxttUCv3nepfKnj/kwzO5afoig5AfuCkpSU3mks\n0kp4nuuI3Ybsz8zbbffSzg4m7opkSYOJPj6Qpmlt8GthN9pIl0OKrtK29MCWpKhT\ntBHZo9vEWDaOUMatsVaesDVAmToMRUK0FJ6eSAlUB/+eBnM8XtUYD8IMgq/a46b/\nZk8oiwvPAgMBAAECggEAMyRSpq6Y4kG+nkNXl+JVpuPLXyxIOgTehKz9OgDURV1R\n6tF+/8U/NVtRzWh3i7aDeg9uOfti323BLoumsDoR9mFXJ6ZpH6JLPc3FLWI7kVg1\n9hNbw871UDy4nGOyxzqAmFfkDxM3Sd6j5b6+58vXSUI7C8xmMRwKXUoBPAPyLNcJ\n1st2t25YehqCZHbl02+ksZbza0iW4RRGgFdkDh6dG6foRXLZjaand6I8bV3yMp6W\nDvAiaNnCWfe6tQrneNUywEdQKkU1N8PP+Gwapl6LixUhgkWI8PHSkYHZbM1hUW8j\n3WROX5/LYL+jiB+YsCMY2vtmtJZTwC1WLOpNb9+Y7QKBgQDNkqcKZOmK3jWKJFWv\nskI5zBpCONCjh0tV1L96+sKfue8gqTiA1Fzf6SkyT4KOAqZh7jfFPSU4/2NKeXdb\ntNxYS/G2Hahv7/Sso56yHFm1yx6pbf4VApybCyiO+XOHMNJUX11pEFgSRKZ7Mvj1\nN3QmuZ42mYdk4ll8tea10ozhOwKBgQDL6oP4PBaAml/C+lBqG/a6FjxnCGId9RcP\nqMUn3CFOmat+erui2Fgc8XIhJ3SyOfe4ZWyNSZ86gN+A/LGMYcGXIrjg+HWZ0uSk\nGr4RW7UY07oA5hPH8YxrI7Y9MSf1/0tq5OtkNN3S2G/3MraVVFH7pH+YEaH+pyfJ\nasRztNIWfQKBgQCsvmJNkrTJM6ar2ZKDXHjYFpGuOg3gjI0ap/brgZJQJC80M96+\nKzWMFmK+2x9q9AEaY9JLlPEVb03hRCavUlCihdasYUmsHmhtNeTh6H7eC7xNRZdv\n0k0E4CCJ3EZfQQBNVAGrisdnOnbnKdMYRCv/apTvbp3egXIPIM+o1C/8BwKBgQCG\nlusz1LUlfL7n+j9JSdu3RyXm+2mHTFVESKiYfnqdXmAKwwdFnHXL5LDnoRss54XR\nd2AGgSlPe/AJOsAVYBBeqNRN6K/2L3QpvFznKBiHoneKUFGODqgXryKBkQhHHZGx\npBaZtSsUFzcPebF5LoZOCW0N+dVqNvnTv1ya4iYoIQKBgQCNamYm8wS7dm2a9AgY\nF6f4nGXNmR9HwsdW5DeNBhUQUTJq3k2vqTf0GlisLxrFzjBjPCH0v03gsOyYLJi2\nHvwZ+/9620jks+ydVuxb3VLRdUWAeMNUdGVhpMmxMBkLbYwtxX2zyZakAZQB6uI3\nKEZEthlK81pJXQykIZ22sprC+g==\n-----END PRIVATE KEY-----\n",
+  "client_email": "medi-ques@clean-healer-461115-e2.iam.gserviceaccount.com",
+  "client_id": "108508777827778839551",
+  "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+  "token_uri": "https://oauth2.googleapis.com/token",
+  "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+  "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/medi-ques%40clean-healer-461115-e2.iam.gserviceaccount.com",
+  "universe_domain": "googleapis.com"
+}
